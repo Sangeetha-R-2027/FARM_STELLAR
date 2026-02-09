@@ -1,0 +1,44 @@
+{
+  "name": "farmquest",
+  "version": "1.0.0",
+  "description": "A comprehensive farming quest application with gamified learning experiences",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "install:frontend": "cd frontend && npm install",
+    "install:backend": "cd backend && npm install",
+    "install:all": "npm run install:frontend && npm run install:backend",
+    "build": "npm run build:frontend",
+    "build:frontend": "cd frontend && npm run build",
+    "start": "npm run start:frontend",
+    "start:frontend": "cd frontend && npm run start",
+    "lint": "npm run lint:frontend",
+    "lint:frontend": "cd frontend && npm run lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Bhupesh-S/farmquest.git"
+  },
+  "keywords": [
+    "farming",
+    "agriculture",
+    "gamification",
+    "education",
+    "sustainability",
+    "nextjs",
+    "react"
+  ],
+  "author": "Bhupesh-S",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "dependencies": {
+    "next": "^16.0.8",
+    "next-pwa": "^5.6.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
+  }
+}
