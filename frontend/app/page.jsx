@@ -314,34 +314,6 @@ export default function LandingPage() {
           </div>
         </div>
       </section>
-
-      {/* Footer */}
-      <footer className="relative z-10 border-t border-border bg-card/30 backdrop-blur-sm py-12">
-        <div className="container mx-auto px-6">
-          <div className="max-w-6xl mx-auto">
-            <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 bg-gradient-to-br from-primary to-accent rounded-xl flex items-center justify-center">
-                  <Sprout className="w-6 h-6 text-white" />
-                </div>
-                <div>
-                  <h3 className="font-bold text-lg">FarmStellar</h3>
-                  <p className="text-sm text-muted-foreground">Grow Your Knowledge</p>
-                </div>
-              </div>
-
-              <div className="text-center md:text-right">
-                <p className="text-sm text-muted-foreground">
-                  © 2025 FarmStellar. All rights reserved.
-                </p>
-                <p className="text-xs text-muted-foreground mt-1">
-                  Empowering farmers through gamified learning
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </footer>
     </div>
   )
 }
